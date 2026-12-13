@@ -9,7 +9,7 @@ An explainable, production-ready, adversarial multi-agent verification pipeline 
 
 ---
 
-## 🌟 Key Highlights
+## 🌟 Key Highlights:
 
 - **Adversarial Dual-Agent Debate**: Pits an evidentiary **Defender** (confirming hypothesis) against a relentless **Prosecutor** (adversarial counter-hypothesis generator) to eliminate confirmation bias.
 - **Scientific Consensus Confirmation**: When a claim is true, the prosecutor conducts an adversarial web probe; finding zero refutations triggers an explicit scientific consensus verdict.
